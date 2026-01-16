@@ -1,0 +1,11 @@
+<?php
+// Local Development Database Configuration
+// Copy this file to database_local.php and update with your local settings
+// This file is ignored in production
+
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_NAME', 'finance_app');
+?>
+
